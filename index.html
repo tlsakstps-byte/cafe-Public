@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="우리가 알지 못하는 바다의 비밀을 품은 소금, 그리고 소금의 비밀을 아는 대나무숲의 풍경이 펼쳐지는 로스터리">
+  <title>bamboo knows the salts' secret</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="home">
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#home">
+        <span class="brand-mark" aria-hidden="true">
+          <span class="leaf"></span>
+          <span class="brand-waves">≋</span>
+        </span>
+        <span class="brand-type">
+          <span class="brand-note">강릉 로스터리</span>
+          <span class="brand-name" lang="en">bamboo knows the salts' secret</span>
+        </span>
+      </a>
+
+      <div class="header-actions">
+        <a class="header-photo" href="#menu" aria-label="대표 메뉴 보기">
+          <img src="images/bamboo-shoot-salt-bread.jpg" alt="" width="32" height="32">
+        </a>
+        <button class="nav-toggle" type="button" aria-label="페이지 탐색" aria-controls="header-nav" aria-expanded="false" hidden>
+          <span aria-hidden="true"></span>
+        </button>
+        <nav class="header-nav" id="header-nav" aria-label="페이지 탐색" hidden>
+          <a href="#home">홈</a>
+          <a href="#about">카페 소개</a>
+          <a href="#menu">메뉴</a>
+          <a href="#hours">영업시간</a>
+          <a href="#directions">오시는 길</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <div class="page-layout">
+    <nav class="side-nav" aria-label="주요 메뉴">
+      <a href="#home" aria-current="location">홈</a>
+      <a href="#about">카페 소개</a>
+      <a href="#menu">메뉴</a>
+      <a href="#hours">영업시간</a>
+      <a href="#directions">오시는 길</a>
+    </nav>
+
+    <main class="site-panel">
+      <div class="intro-grid">
+        <figure class="gallery" aria-label="카페와 대표 메뉴 사진">
+          <div class="gallery-frame" id="gallery-photos">
+            <img src="images/cafe.jpg" width="1536" height="1024" alt="나무 창틀 너머로 푸른 바다가 보이는 카페" data-caption="바다가 보이는 창가" fetchpriority="high">
+            <img src="images/salted-blue-latte.jpg" width="900" height="600" alt="푸른빛 라떼와 작은 소금 접시" data-caption="솔티드블루라떼" hidden>
+            <img src="images/bamboo-forest-latte.jpg" width="900" height="600" alt="초록색 잔에 담긴 대나무숲 라떼" data-caption="대나무숲 라떼" hidden>
+            <img src="images/bamboo-shoot-salt-bread.jpg" width="900" height="600" alt="접시에 담긴 노릇한 죽순소금빵" data-caption="죽순소금빵" hidden>
+            <button class="gallery-arrow gallery-prev" type="button" aria-label="이전 사진" aria-controls="gallery-photos" hidden><span aria-hidden="true"></span></button>
+            <button class="gallery-arrow gallery-next" type="button" aria-label="다음 사진" aria-controls="gallery-photos" hidden><span aria-hidden="true"></span></button>
+          </div>
+          <figcaption class="gallery-caption" aria-live="polite">바다가 보이는 창가</figcaption>
+        </figure>
+
+        <section class="about" id="about" aria-labelledby="about-title">
+          <div class="bamboo-art" aria-hidden="true">
+            <span></span><span></span><span></span><span></span><span></span><span></span>
+          </div>
+          <h1 id="about-title">바다와<br>대나무숲</h1>
+          <p>우리가 알지 못하는 바다의 비밀을 품은 소금, 그리고 소금의 비밀을 아는 대나무숲의 풍경이 펼쳐지는 로스터리</p>
+        </section>
+
+        <aside class="visit" aria-label="방문 안내">
+          <div class="visit-card">
+            <div class="visit-stamp" aria-hidden="true">
+              <span class="leaf"></span>
+              <span>강릉<br>로스터리</span>
+              <strong>카페</strong>
+            </div>
+
+            <section class="visit-row">
+              <span class="visit-icon pin-icon" aria-hidden="true"></span>
+              <div>
+                <h2>오시는 길</h2>
+                <address>솔향 1997 26번지</address>
+              </div>
+            </section>
+
+            <section class="visit-row" id="hours">
+              <span class="visit-icon clock-icon" aria-hidden="true"></span>
+              <div>
+                <h2>영업시간</h2>
+                <dl class="hours-list">
+                  <div>
+                    <dt>화~일요일</dt>
+                    <dd><time datetime="11:00">11:00</time>~<time datetime="19:00">19:00</time></dd>
+                  </div>
+                  <div>
+                    <dt>월요일</dt>
+                    <dd>쉼</dd>
+                  </div>
+                </dl>
+              </div>
+            </section>
+
+            <section class="visit-row">
+              <span class="visit-icon cup-icon" aria-hidden="true"></span>
+              <div>
+                <h2>대표 메뉴</h2>
+                <a href="#menu">라떼 2종과 죽순소금빵</a>
+              </div>
+            </section>
+          </div>
+
+          <figure class="location" id="directions" aria-label="오시는 길">
+            <img src="images/coast.jpg" alt="바다와 대나무숲이 만나는 해안 풍경 일러스트" width="900" height="900">
+            <figcaption><span aria-hidden="true"></span>솔향 1997 26번지</figcaption>
+          </figure>
+        </aside>
+      </div>
+
+      <a class="reservation-jump" href="#reservation">예약 남기기</a>
+
+      <section class="menu-section" id="menu" aria-labelledby="menu-title">
+        <h2 id="menu-title">대표 메뉴</h2>
+        <ul class="menu-grid">
+          <li class="menu-card">
+            <button class="menu-photo-button" type="button" aria-haspopup="dialog" aria-label="솔티드블루라떼 사진 크게 보기">
+              <img src="images/menu1.jpg" width="900" height="600" alt="소금을 곁들인 푸른빛 아이스 라떼" loading="lazy">
+            </button>
+            <div class="menu-card-text">
+              <h3>솔티드블루라떼</h3>
+              <data value="4500">4,500원</data>
+            </div>
+          </li>
+          <li class="menu-card">
+            <button class="menu-photo-button" type="button" aria-haspopup="dialog" aria-label="대나무숲 라떼 사진 크게 보기">
+              <img src="images/menu2.jpg" width="900" height="600" alt="초록 라떼 위에 하얀 잎 모양을 그린 대나무숲 라떼" loading="lazy">
+            </button>
+            <div class="menu-card-text">
+              <h3>대나무숲 라떼</h3>
+              <data value="5000">5,000원</data>
+            </div>
+          </li>
+          <li class="menu-card">
+            <button class="menu-photo-button" type="button" aria-haspopup="dialog" aria-label="죽순소금빵 사진 크게 보기">
+              <img src="images/menu3.jpg" width="900" height="600" alt="노릇한 죽순소금빵과 반으로 자른 단면" loading="lazy">
+            </button>
+            <div class="menu-card-text">
+              <h3>죽순소금빵</h3>
+              <data value="6000">6,000원</data>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section class="reservation-section" id="reservation" aria-labelledby="reservation-title">
+        <h2 id="reservation-title">메뉴 예약 메모</h2>
+        <p class="reservation-note">메모는 이 브라우저에 저장됩니다.</p>
+
+        <form class="reservation-form" novalidate>
+          <div class="reservation-field">
+            <label for="reservation-nickname">별명 <span>(필수)</span></label>
+            <input id="reservation-nickname" name="nickname" type="text" maxlength="20" required aria-describedby="reservation-nickname-error">
+            <p class="reservation-error" id="reservation-nickname-error" hidden></p>
+          </div>
+          <div class="reservation-field">
+            <label for="reservation-menu">메뉴 <span>(필수)</span></label>
+            <select id="reservation-menu" name="menu" required aria-describedby="reservation-menu-error">
+              <option value="">메뉴를 선택해 주세요</option>
+            </select>
+            <p class="reservation-error" id="reservation-menu-error" hidden></p>
+          </div>
+          <div class="reservation-field">
+            <label for="reservation-quantity">개수 <span>(필수)</span></label>
+            <input id="reservation-quantity" name="quantity" type="number" min="1" max="10" step="1" inputmode="numeric" required aria-describedby="reservation-quantity-error">
+            <p class="reservation-error" id="reservation-quantity-error" hidden></p>
+          </div>
+          <div class="reservation-field">
+            <label for="reservation-pickup">찾을 시간 <span>(선택)</span></label>
+            <input id="reservation-pickup" name="pickupTime" type="time" aria-describedby="reservation-pickup-error">
+            <p class="reservation-error" id="reservation-pickup-error" hidden></p>
+          </div>
+          <div class="reservation-form-actions">
+            <button class="reservation-submit" type="submit">메모 저장</button>
+            <button class="reservation-cancel" type="button" hidden>고치기 취소</button>
+          </div>
+        </form>
+        <p class="reservation-status" role="status"></p>
+
+        <div class="reservation-results">
+          <div class="reservation-results-header">
+            <h3>저장한 메모</h3>
+            <p class="reservation-count">예약 0건</p>
+          </div>
+          <p class="reservation-empty">아직 예약이 없어요. 위에서 메뉴를 골라 남겨 보세요</p>
+          <ul class="reservation-list" hidden></ul>
+        </div>
+        <template id="reservation-item">
+          <li class="reservation-item">
+            <strong class="reservation-item-menu"></strong>
+            <span class="reservation-item-quantity"></span>
+            <span class="reservation-item-pickup"></span>
+            <div class="reservation-item-actions">
+              <button class="reservation-edit" type="button">고치기</button>
+              <button class="reservation-delete" type="button">지우기</button>
+            </div>
+          </li>
+        </template>
+      </section>
+    </main>
+  </div>
+
+  <dialog class="menu-photo-dialog" aria-labelledby="menu-photo-title" aria-describedby="menu-photo-price">
+    <div class="menu-photo-header">
+      <div class="menu-photo-caption">
+        <h2 id="menu-photo-title"></h2>
+        <p id="menu-photo-price"></p>
+      </div>
+      <form method="dialog">
+        <button class="menu-photo-close" type="submit" autofocus>닫기</button>
+      </form>
+    </div>
+    <div class="menu-photo-preview"></div>
+  </dialog>
+</body>
+</html>
